@@ -1,0 +1,35 @@
+OK   |T0| = 160 (from Table 4)
+OK   |U| = 200, U = F_3^7 minus (-T0-T0)
+OK   |M| = 182 (disjoint union T0,E,C,D+,D-)
+OK   M and U disjoint
+OK   (-M-M) cap U empty  [Axiom 1: no zero-sum triple T,T,O]
+OK   U has 80 proper lines (got 80)
+OK   U has 64 isolated points
+OK   the 8 degree-10 points of U are as listed
+OK   every line of U has exactly one degree-10 point
+OK   U active graph bipartite: every line gets colours 0,+1,-1
+OK   U colour classes have sizes 64, 8, 64 (got [64, 8, 64])
+OK   each U colour class is a cap set
+OK   all 80 lines of U are rainbow
+first-level colourings of M consistent with Lu (E,C -> 0, D+- -> +-1, T0 -> +-1): 16
+of these, satisfying every property used in Sec. 5: 16
+OK   a colouring of M with all of Lu App. B properties exists
+OK   first-level colouring covers all 182 points of M
+OK   every line of M has colour sum 0 (inside one fibre or rainbow)
+OK   M fibres sizes 83, 16, 83 (got [83, 16, 83])
+OK   zero fibre = E union C
+OK   258 rainbow lines (got 258)
+OK   zero fibre: 8 lines, all inside C
+OK   every point of C on exactly two lines
+OK   f(v) = v1 + v6 maps every C line onto F_3
+OK   f has 4 preimages per value in C
+OK   E isolated in the zero fibre
+OK   fibre +1 has 35 internal lines (got 35)
+OK   fibre +1 has 24 isolated points
+OK   fibre +1: second-level seeds lie in the 59-point part
+OK   fibre +1: second-level colouring (64 candidates) with sizes 29,1,29, zero-sum on all 35 lines, 13 rainbow + 22 internal, each 29-fibre = 11-spoke star on 23 points + 6 isolated
+OK   fibre -1 has 35 internal lines (got 35)
+OK   fibre -1 has 24 isolated points
+OK   fibre -1: second-level seeds lie in the 59-point part
+OK   fibre -1: second-level colouring (64 candidates) with sizes 29,1,29, zero-sum on all 35 lines, 13 rainbow + 22 internal, each 29-fibre = 11-spoke star on 23 points + 6 isolated
+ALL GEOMETRY CHECKS PASS

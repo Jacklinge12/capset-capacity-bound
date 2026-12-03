@@ -1,0 +1,13 @@
+# name	referee_L5	checker_L1	reason   (IGNORES-FIELD: checker_L1 uses fixed f, S, t and Lu exact node rates and never reads these certificate fields, so the corruption does not change what it verifies)
+u_plus1_all	REJECT	REJECT	window: state-1 head-triple sum of u too large
+l_minus1_all	REJECT	REJECT	window: state-2 head-triple sum of l too small
+flip_bit	REJECT	REJECT	witness property or structure broken by a flipped bit in a gadget row
+dup_row	REJECT	REJECT	duplicate gadget row
+eta183_up	REJECT	IGNORES-FIELD	stated node rate disagrees with Lu Table 2 / certified prices
+f_negative	REJECT	IGNORES-FIELD	f must be positive
+t_eq_1	REJECT	IGNORES-FIELD	tilt t must exceed 1
+seed_unproven	REJECT	REJECT	seed z is not a proven lower bound
+n_minus1	REJECT	REJECT	walk length changed: windows/D no longer valid
+D_wrong	REJECT	REJECT	stated D does not match the layout
+c1_target_up	REJECT	REJECT	target above the certified value of c1 (implied 2.2296489779653)
+p_negative	REJECT	REJECT	price witness must be positive

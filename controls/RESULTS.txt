@@ -1,0 +1,13 @@
+u_plus1_all     referee_L5 REJECT   checker_L1 REJECT   | expected: window: state-1 head-triple sum of u too large | referee: REJECT: F6 window: a state-1 head triple has sum u = 125 >= 124
+l_minus1_all    referee_L5 REJECT   checker_L1 REJECT   | expected: window: state-2 head-triple sum of l too small | referee: REJECT: F6 window: a state-2 head triple has sum l = 61 <= 62
+flip_bit        referee_L5 REJECT   checker_L1 REJECT   | expected: witness property or structure broken by a flipped bit in a gadget row | referee: REJECT: F2 witness property fails on 5 multisets
+dup_row         referee_L5 REJECT   checker_L1 REJECT   | expected: duplicate gadget row | referee: REJECT: F1 duplicate rows
+eta183_up       referee_L5 REJECT   checker_L1 ignores  | expected: stated node rate disagrees with Lu Table 2 / certified prices | referee: REJECT: P stated node rates for b = 183 disagree with Lu Table 2
+f_negative      referee_L5 REJECT   checker_L1 ignores  | expected: f must be positive | referee: REJECT: P f must be positive
+t_eq_1          referee_L5 REJECT   checker_L1 ignores  | expected: tilt t must exceed 1 | referee: REJECT: P need t > 1, target > 1
+seed_unproven   referee_L5 REJECT   checker_L1 REJECT   | expected: seed z is not a proven lower bound | referee: REJECT: seed z = 22297/10000 is not <= Lu's Theorem 1.1 or an accepted target
+n_minus1        referee_L5 REJECT   checker_L1 REJECT   | expected: walk length changed: windows/D no longer valid | referee: REJECT: F6 window: a state-1 head triple has sum u = 122 >= 120
+D_wrong         referee_L5 REJECT   checker_L1 REJECT   | expected: stated D does not match the layout | referee: REJECT: certificate D = 1181 but layout gives 1180
+c1_target_up    referee_L5 REJECT   checker_L1 REJECT   | expected: target above the certified value of c1 (implied 2.2296489779653) | referee: REJECT: S rho(K0) does not exceed target^D (claim fails)
+p_negative      referee_L5 REJECT   checker_L1 REJECT   | expected: price witness must be positive | referee: REJECT: P positivity
+ALL CONTROLS REJECTED

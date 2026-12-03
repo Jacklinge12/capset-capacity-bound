@@ -1,0 +1,50 @@
+== ../L1/certs/G33_chain/c1.json
+  layout: 8-bit steps, ports 0/1, slots [2, 3, 5, 6, 7], scalars [4], out 4, emb 5, n = 33, te = 16
+  P stated node rates agree with Lu Table 2 floors (not used for pricing)
+  seed z = 2.229206468135675727981404 (Lu Thm 1.1)
+  scores: trivial 2-i-j on live rows (none given)
+  F2 witness property: OK over all 3654 multisets (0s)
+  F3 |T1|=30 |T2|=30 live: state1 26, state2 26, union 26 of 27 rows
+  F4 scores: null exactly on the 1 non-live rows; conservation holds on all state triples
+  F5 6 row types, 18 head types
+  F6 head-type triples: 17 (state 1), 20 (state 2); max sum u = 122 < 124, min sum l = 64 > 62
+  P INFO certificate witnesses fail tests [1, 2, 3, 4] with Table-2 lower bounds (they assume exact rates); deriving own witnesses
+  P own witnesses pass all four tests exactly with Table-2 lower bounds
+  P X = N p = 161.638257211829256, Y = 128 q = 128.692706788990961
+  K matrices computed (6s); normalised entries K0 ~ [[0.179362, 0.284061], [0.169845, 0.269239]]
+  S rho(K0)*target = 1.000000034537 > 1; rho(K-)*target = 0.935474, rho(K+)*target = 0.994128 < 1
+    implied Lambda >= 2.2296489779653 (float estimate of target*(rho(K0)*target)^(1/D))
+  ACCEPT: Lambda > 22296489779/10000000000
+== ../L1/certs/G33_chain/c2.json
+  layout: 8-bit steps, ports 0/1, slots [2, 3, 5, 6, 7], scalars [4], out 4, emb 5, n = 33, te = 16
+  P stated node rates agree with Lu Table 2 floors (not used for pricing)
+  seed z = 22296489779/10000000000 (earlier accepted certificate)
+  scores: trivial 2-i-j on live rows (none given)
+  F2 witness property: OK over all 3654 multisets (0s)
+  F3 |T1|=30 |T2|=30 live: state1 26, state2 26, union 26 of 27 rows
+  F4 scores: null exactly on the 1 non-live rows; conservation holds on all state triples
+  F5 6 row types, 18 head types
+  F6 head-type triples: 17 (state 1), 20 (state 2); max sum u = 122 < 124, min sum l = 64 > 62
+  P INFO certificate witnesses fail tests [1, 2, 3, 4] with Table-2 lower bounds (they assume exact rates); deriving own witnesses
+  P own witnesses pass all four tests exactly with Table-2 lower bounds
+  P X = N p = 161.638742336080810, Y = 128 q = 128.692846833390234
+  K matrices computed (6s); normalised entries K0 ~ [[0.179362, 0.28406], [0.169846, 0.269239]]
+  S rho(K0)*target = 1.000000012815 > 1; rho(K-)*target = 0.935474, rho(K+)*target = 0.994128 < 1
+    implied Lambda >= 2.2296496050242 (float estimate of target*(rho(K0)*target)^(1/D))
+  ACCEPT: Lambda > 445929921/200000000
+== review/G33/c3_target_up.json
+  layout: 8-bit steps, ports 0/1, slots [2, 3, 5, 6, 7], scalars [4], out 4, emb 5, n = 33, te = 16
+  P stated node rates agree with Lu Table 2 floors (not used for pricing)
+  seed z = 445929921/200000000 (earlier accepted certificate)
+  scores: trivial 2-i-j on live rows (none given)
+  F2 witness property: OK over all 3654 multisets (0s)
+  F3 |T1|=30 |T2|=30 live: state1 26, state2 26, union 26 of 27 rows
+  F4 scores: null exactly on the 1 non-live rows; conservation holds on all state triples
+  F5 6 row types, 18 head types
+  F6 head-type triples: 17 (state 1), 20 (state 2); max sum u = 122 < 124, min sum l = 64 > 62
+  P INFO certificate witnesses fail tests [1, 2, 3, 4] with Table-2 lower bounds (they assume exact rates); deriving own witnesses
+  P own witnesses pass all four tests exactly with Table-2 lower bounds
+  P X = N p = 161.638743023512035, Y = 128 q = 128.692847031833821
+  K matrices computed (7s); normalised entries K0 ~ [[0.179362, 0.28406], [0.169846, 0.269239]]
+  REJECT: S rho(K0) does not exceed target^D (claim fails)
+SOME REJECTED
