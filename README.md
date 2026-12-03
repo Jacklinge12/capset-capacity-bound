@@ -49,7 +49,7 @@ sum u < 124 on state-1 head-type triples and sum l > 62 on state-2 triples. The 
 ## How to verify (Python 3, standard library only, no network)
 ```
 cd results/G33
-sha256sum -c certs/SHA256SUMS
+(cd certs && sha256sum -c SHA256SUMS)
 python -X utf8 referee_L5/referee.py certs/c1.json certs/c2.json certs/c3.json   # independent referee, ~15 min, ends "ALL ACCEPTED"
 python -X utf8 checker_L1/run.py gcheck certs                                     # L1 pipeline checker, ~30 s, ends "G CHAIN PASS"
 python -X utf8 -B checker_L1_indep/gcheck_indep.py certs                          # L1 independent checker (no shared code), ~30 s, ends "RESULT PASS"
